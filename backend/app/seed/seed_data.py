@@ -1,0 +1,3 @@
+from app.seed.catalog import CATALOG_COUNTRIES
+
+SEED_COUNTRIES = CATALOG_COUNTRIES
